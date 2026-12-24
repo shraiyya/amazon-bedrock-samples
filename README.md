@@ -1,3 +1,5 @@
+> **Repository context:** This repository is a fork of [aws-samples/amazon-bedrock-samples](https://github.com/aws-samples/amazon-bedrock-samples). The documentation below describes the upstream project. Fork ownership alone does not establish authorship of its implementation.
+
 # Amazon Bedrock Samples 
 
 To leverage this repository please use our website powered by this GitHub: [Website](https://aws-samples.github.io/amazon-bedrock-samples/)
